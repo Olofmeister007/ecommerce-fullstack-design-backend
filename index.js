@@ -14,7 +14,7 @@ console.log("verifyAdmin:", typeof verifyAdmin);
 const app = express();
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://your-app.vercel.app",  // ← you'll update this after first Vercel deploy
+  "https://ecommerce-fullstack-design-frontend-djmp8jali.vercel.app/",  // ← you'll update this after first Vercel deploy
 ];
 
 app.use(cors({
