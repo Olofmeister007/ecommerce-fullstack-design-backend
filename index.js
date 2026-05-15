@@ -12,21 +12,8 @@ console.log("verifyAdmin:", typeof verifyAdmin);
 // console.log("createProduct:", typeof createProduct);
 
 const app = express();
-const allowedOrigins = [
-  "http://localhost:5173",
-  "https://ecommerce-fullstack-design-frontend-djmp8jali.vercel.app/",  // ← you'll update this after first Vercel deploy
-];
 
-app.use(cors({
-  origin: (origin, callback) => {
-    if (!origin || allowedOrigins.includes(origin)) {
-      callback(null, true);
-    } else {
-      callback(new Error("Not allowed by CORS"));
-    }
-  },
-  credentials: true,
-}));
+app.use(cors());
 app.use(express.json());
 
 const PORT = process.env.PORT || 3001;
